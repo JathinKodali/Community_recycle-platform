@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink-900: #0f172a;
+  --ink-700: #334155;
+  --surface-base: #f3f6f4;
+  --surface-spotlight: #eef9f1;
+
+  font-family: "Manrope", "Sora", sans-serif;
+  color: var(--ink-900);
+  background-color: var(--surface-base);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(13, 166, 62, 0.12) 0%, transparent 30%),
+    radial-gradient(circle at 88% 0%, rgba(132, 204, 22, 0.12) 0%, transparent 32%),
+    linear-gradient(180deg, var(--surface-spotlight) 0%, var(--surface-base) 42%, #f7f9f8 100%);
+  color: var(--ink-900);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Sora", "Manrope", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  transition-duration: 200ms;
+  transition-timing-function: ease;
+}
+
+::selection {
+  background: rgba(9, 166, 62, 0.2);
+  color: #0b3d1c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
